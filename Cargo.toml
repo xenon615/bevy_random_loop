@@ -8,6 +8,7 @@ categories = ["game-development"]
 license = "MIT OR Apache-2.0"
 repository = "https://github.com/xenon615/bevy_random_loop"
 description = "Generates ordered 3D closed-loop points for splines, race tracks, roads, or perimeter meshes."
+readme = "Readme.md"
 
 
 [profile.dev]
