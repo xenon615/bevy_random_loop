@@ -32,5 +32,6 @@ Smooth it
 ## Version Compatibility
 | bevy | bevy_random_loop |
 | ---- | ------------------------- |
+| 0.20 | 0.3, master               |
+| 0.19 | 0.2                       |
 | 0.18 | 0.1                       |
-| 0.19 | 0.2, master               |
