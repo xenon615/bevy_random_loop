@@ -1,4 +1,4 @@
-use bevy::prelude::*;
+use bevy_math::{Vec3, vec3};
 use std::{collections::HashMap};
 
 

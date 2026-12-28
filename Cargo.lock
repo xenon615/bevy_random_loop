@@ -1484,6 +1484,7 @@ name = "bevy_random_loop"
 version = "0.3.0"
 dependencies = [
  "bevy",
+ "bevy_math",
  "fastrand",
 ]
 
